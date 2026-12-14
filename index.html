@@ -1,16 +1,284 @@
-<!doctype html>
-<html lang="<!-- figma:lang -->">
-  <head>
-    <!-- figma:head-start -->
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title><!-- figma:title --></title>
-    <!-- figma:head-end -->
-  </head>
-  <body>
-    <!-- figma:body-start -->
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-    <!-- figma:body-end -->
-  </body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Drake Smith | AI Engineer and Software Engineer</title>
+  <meta name="description" content="Drake Smith builds AI agent systems: agent harnesses, multi-agent code generation with LangGraph and MCP, and Unity/XR experiences. B.S. Software Engineering, UC Irvine.">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121a23" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://greasysponge.github.io/">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Drake Smith | AI Engineer and Software Engineer">
+  <meta property="og:description" content="Agent harnesses, multi-agent systems and Unity/XR. B.S. Software Engineering, UC Irvine.">
+  <meta property="og:url" content="https://greasysponge.github.io/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/schibsted-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Drake Smith",
+    "jobTitle": "AI Engineer",
+    "email": "mailto:finddrake2@gmail.com",
+    "url": "https://greasysponge.github.io/",
+    "sameAs": ["https://www.linkedin.com/in/drake-smith-swe/", "https://github.com/GreasySponge"],
+    "alumniOf": [{"@type": "CollegeOrUniversity", "name": "University of California, Irvine"}, {"@type": "CollegeOrUniversity", "name": "Orange Coast College"}],
+    "address": {"@type": "PostalAddress", "addressRegion": "CA", "addressLocality": "Orange County"}
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="masthead">
+    <div class="wrap masthead-grid">
+      <div class="ident">
+        <h1>Drake Smith</h1>
+        <p class="role">AI Engineer and Software Engineer</p>
+        <ul class="contact">
+          <li>Orange County, CA</li>
+          <li><a href="mailto:finddrake2@gmail.com">finddrake2@gmail.com</a></li>
+          <li><a href="tel:+17146739937">714&#8209;673&#8209;9937</a></li>
+          <li><a href="https://www.linkedin.com/in/drake-smith-swe/" rel="me">LinkedIn</a></li>
+          <li><a href="https://github.com/GreasySponge" rel="me">GitHub</a></li>
+        </ul>
+      </div>
+      <div class="actions">
+        <a class="btn primary" href="Drake_Smith_Resume.pdf" download>Download resume (PDF)</a>
+        <a class="btn" href="mailto:finddrake2@gmail.com">Email me</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="tabbar" aria-label="Sections">
+    <div class="wrap">
+      <ul class="tabs" data-tabs>
+        <li><a href="#overview" id="tab-overview">Overview</a></li>
+        <li><a href="#experience" id="tab-experience">Experience</a></li>
+        <li><a href="#projects" id="tab-projects">Projects</a></li>
+        <li><a href="#skills" id="tab-skills">Skills</a></li>
+        <li><a href="#education" id="tab-education">Education</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main" class="wrap" tabindex="-1">
+
+    <section id="overview" class="panel" aria-labelledby="h-overview">
+      <h2 id="h-overview" class="panel-title">Overview</h2>
+      <p class="lede">I build AI agent systems that do real work: harnesses that let models operate software, and multi-agent pipelines that plan, write and test code.</p>
+      <p class="prose">I'm a software engineer with a B.S. in Software Engineering from UC Irvine (March 2027). At SimInsights I built an agent harness that runs VR education simulations end to end and checks them for completeness and accuracy. Before engineering, I spent six years in the U.S. Air Force coordinating rescue missions and training Airmen on electronic warfare systems, and I've shipped several Unity and XR projects.</p>
+
+      <h3 class="subhead">Highlights</h3>
+      <ul class="highlights">
+        <li>
+          <a href="#experience">
+            <span class="hl-figure">1,200 sims</span>
+            <span class="hl-text">tested by an AI agent I helped build at SimInsights, saving 200 man-hours of manual QA</span>
+          </a>
+        </li>
+        <li>
+          <a href="#projects">
+            <span class="hl-figure">80%+ pass rate</span>
+            <span class="hl-text">on 10+ auto-generated tests from AI Coder, my LangGraph and MCP multi-agent system</span>
+          </a>
+        </li>
+        <li>
+          <a href="#experience">
+            <span class="hl-figure">6 years</span>
+            <span class="hl-text">in the U.S. Air Force at Nellis AFB, with a DoD Secret clearance (archived)</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <section id="experience" class="panel" aria-labelledby="h-experience">
+      <h2 id="h-experience" class="panel-title">Experience</h2>
+      <ol class="rail">
+        <li class="entry lead">
+          <div class="entry-head">
+            <h3>AI Engineering Intern <span class="org">at SimInsights, Irvine, CA</span></h3>
+            <p class="when"><time datetime="2026-10">Oct 2026</time> – <time datetime="2026-12">Dec 2026</time></p>
+          </div>
+          <ul class="bullets">
+            <li>Built an agent harness that lets an AI model operate VR education simulations through a custom control tool, running each sim step by step as a human tester would.</li>
+            <li>Automated QA for VR education sims: the agent worked through a catalog of <strong>1,200 simulations</strong>, checking each for completeness and accuracy and saving <strong>200 man-hours</strong> of manual testing.</li>
+            <li>Developed the tooling the agent used to drive the sims, connecting LLM decision-making to the simulation runtime.</li>
+          </ul>
+        </li>
+        <li class="entry">
+          <div class="entry-head">
+            <h3>Airman, Electronic Warfare <span class="org">at U.S. Air Force, Nellis AFB, NV</span></h3>
+            <p class="when"><time datetime="2016-01">Jan 2016</time> – <time datetime="2022-01">Jan 2022</time></p>
+          </div>
+          <ul class="bullets">
+            <li>Coordinated critical missions and Global Response Force deployments within 72 hours of tasking.</li>
+            <li>Used IT systems to support the planning and execution of rescue operations.</li>
+            <li>Trained new Airmen on HH-60 helicopter electronic warfare systems, maintenance and readiness.</li>
+            <li>Coordinated logistics across maintenance, supply, PMEL, operations and other squadrons, including classified and hazardous materials.</li>
+          </ul>
+        </li>
+      </ol>
+    </section>
+
+    <section id="projects" class="panel" aria-labelledby="h-projects">
+      <div class="panel-head">
+        <h2 id="h-projects" class="panel-title">Projects</h2>
+        <div class="filters" role="group" aria-label="Filter projects" data-filters hidden>
+          <button type="button" aria-pressed="true" data-filter="all">All</button>
+          <button type="button" aria-pressed="false" data-filter="ai">AI engineering</button>
+          <button type="button" aria-pressed="false" data-filter="xr">Unity and XR</button>
+        </div>
+      </div>
+
+      <div class="projects">
+        <article class="project feature" data-kind="ai" aria-labelledby="p-aicoder">
+          <div class="project-text">
+            <h3 id="p-aicoder">AI Coder: multi-agent code and test generation</h3>
+            <p class="stack">Python, LangGraph, Gemini API, MCP, Docker, Gradio</p>
+            <p>A multi-agent system that plans, writes and tests code, orchestrated as a LangGraph state graph with conditional retry routing. Agents work through an MCP server (Streamable HTTP) that runs code and pytest suites in an isolated Docker sandbox, with per-model token and call tracking for cost reporting.</p>
+            <p>It met its quality gate on a CyberDefender spec: working code plus <strong>10+ generated tests at an 80%+ pass rate</strong> within bounded retries, served through a Gradio UI.</p>
+          </div>
+          <figure class="diagram">
+            <svg viewBox="0 0 420 240" role="img" aria-labelledby="dg-title dg-desc">
+              <title id="dg-title">AI Coder agent graph</title>
+              <desc id="dg-desc">A spec flows through plan, code and test agents to finalize. If tests fail, the graph routes back to the code agent with feedback. The code and test agents call an MCP sandbox in Docker that writes files and runs pytest.</desc>
+              <defs>
+                <marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="dg-arrowhead"/></marker>
+                <marker id="arw-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="dg-arrowhead-accent"/></marker>
+              </defs>
+              <g class="dg-edges">
+                <line x1="62" y1="80" x2="92" y2="80" marker-end="url(#arw)"/>
+                <line x1="152" y1="80" x2="182" y2="80" marker-end="url(#arw)"/>
+                <line x1="242" y1="80" x2="272" y2="80" marker-end="url(#arw)"/>
+                <line x1="332" y1="80" x2="352" y2="80" marker-end="url(#arw)"/>
+                <path class="dg-retry" d="M302,58 C302,22 212,22 212,56" marker-end="url(#arw-accent)"/>
+                <line class="dg-dash" x1="212" y1="102" x2="212" y2="168"/>
+                <line class="dg-dash" x1="302" y1="102" x2="302" y2="168"/>
+              </g>
+              <g class="dg-nodes">
+                <rect x="6" y="62" width="56" height="36" rx="18" class="dg-io"/><text x="34" y="84">spec</text>
+                <rect x="92" y="60" width="60" height="40" rx="8"/><text x="122" y="84">plan</text>
+                <rect x="182" y="60" width="60" height="40" rx="8"/><text x="212" y="84">code</text>
+                <rect x="272" y="60" width="60" height="40" rx="8"/><text x="302" y="84">test</text>
+                <rect x="352" y="60" width="62" height="40" rx="8" class="dg-io"/><text x="383" y="84">finalize</text>
+                <text x="257" y="16" class="dg-note dg-accent">retry with feedback</text>
+                <text x="257" y="138" class="dg-note">tool calls</text>
+                <rect x="150" y="168" width="214" height="62" rx="10" class="dg-sandbox"/>
+                <text x="257" y="194" class="dg-strong">MCP sandbox (Docker)</text>
+                <text x="257" y="214" class="dg-note">write files, run pytest</text>
+              </g>
+            </svg>
+            <figcaption>The agent graph: failed tests send the code agent back for another try, up to a retry limit.</figcaption>
+          </figure>
+        </article>
+
+        <article class="project" data-kind="xr" aria-labelledby="p-sccca">
+          <div class="project-text">
+            <h3 id="p-sccca">SCCCA VR Experience</h3>
+            <p class="stack">Unity, C#, HLSL, Meta Quest</p>
+            <p>A VR experience for the South Coast Chinese Cultural Association's anniversary, with custom shaders, guided cameras and reusable scripts.</p>
+          </div>
+          <ul class="gallery" data-gallery>
+            <li><a href="assets/img/sccca-blossom.avif"><img src="assets/img/sccca-blossom-thumb.avif" width="560" height="312" loading="lazy" alt="Red blossom tree on a mountain island"></a></li>
+            <li><a href="assets/img/sccca-courtyard.avif"><img src="assets/img/sccca-courtyard-thumb.avif" width="560" height="306" loading="lazy" alt="Courtyard scene with particle effects and a night sky"></a></li>
+            <li><a href="assets/img/sccca-landscape.avif"><img src="assets/img/sccca-landscape-thumb.avif" width="560" height="305" loading="lazy" alt="Wide landscape view of a mountain range in VR"></a></li>
+          </ul>
+        </article>
+
+        <article class="project" data-kind="xr" aria-labelledby="p-psyche">
+          <div class="project-text">
+            <h3 id="p-psyche">NASA Psyche Mission Web Game</h3>
+            <p class="stack">Unity, WebGL</p>
+            <p>An educational board game built from NASA Psyche Mission specifications to teach teens about the mission and spark interest in space.</p>
+            <p><a class="inline-link" href="https://arcenyr.itch.io/psyche-user-testing">Play it on itch.io</a></p>
+          </div>
+          <ul class="gallery" data-gallery>
+            <li><a href="assets/img/psyche-board.avif"><img src="assets/img/psyche-board-thumb.avif" width="560" height="310" loading="lazy" alt="Full game board with the asteroid belt in the center"></a></li>
+            <li><a href="assets/img/psyche-card.avif"><img src="assets/img/psyche-card-thumb.avif" width="560" height="315" loading="lazy" alt="Property card for the Metal space on the board"></a></li>
+            <li><a href="assets/img/psyche-pawns.avif"><img src="assets/img/psyche-pawns-thumb.avif" width="560" height="313" loading="lazy" alt="Pawn selection screen with player and bot options"></a></li>
+          </ul>
+        </article>
+
+        <article class="project" data-kind="xr" aria-labelledby="p-uci">
+          <div class="project-text">
+            <h3 id="p-uci">UCI Dorms VR Tour</h3>
+            <p class="stack">Unity, VR, live guidance</p>
+            <p>A 1:1 virtual replica of UCI dorms, built when COVID halted in-person tours. I guided prospective students and families through it live at the UCI Celebrate event.</p>
+          </div>
+          <ul class="gallery" data-gallery>
+            <li><a href="assets/img/uci-dorm.avif"><img src="assets/img/uci-dorm-thumb.avif" width="560" height="280" loading="lazy" alt="VR replica of a UCI dorm room with bunk beds and storage"></a></li>
+            <li><a href="assets/img/uci-event-1.avif"><img src="assets/img/uci-event-1-thumb.avif" width="420" height="560" loading="lazy" alt="Prospective students and families trying the VR dorm tour"></a></li>
+            <li><a href="assets/img/uci-event-2.avif"><img src="assets/img/uci-event-2-thumb.avif" width="420" height="560" loading="lazy" alt="Attendees using VR headsets with staff guiding them at UCI Celebrate"></a></li>
+          </ul>
+        </article>
+      </div>
+      <p class="empty" data-empty hidden>No projects match this filter.</p>
+    </section>
+
+    <section id="skills" class="panel" aria-labelledby="h-skills">
+      <h2 id="h-skills" class="panel-title">Skills</h2>
+      <dl class="skills">
+        <div>
+          <dt>AI engineering</dt>
+          <dd><ul class="chips"><li>LLM agent harnesses</li><li>Tool calling</li><li>Multi-agent orchestration (LangGraph)</li><li>Model Context Protocol (MCP)</li><li>Gemini API</li><li>Agentic QA automation</li><li>Retrieval-augmented generation (RAG)</li><li>Docker</li></ul></dd>
+        </div>
+        <div>
+          <dt>Languages</dt>
+          <dd><ul class="chips"><li>Python</li><li>C#</li><li>C++</li><li>Java</li><li>SQL (MySQL)</li></ul></dd>
+        </div>
+        <div>
+          <dt>Engines and XR</dt>
+          <dd><ul class="chips"><li>Unity</li><li>Godot</li><li>Meta Quest / VR</li><li>HLSL shaders</li><li>WebGL builds</li></ul></dd>
+        </div>
+        <div>
+          <dt>Practices</dt>
+          <dd><ul class="chips"><li>OOP</li><li>Data structures</li><li>UML and ER modeling</li><li>Git and GitHub</li><li>Scrum</li><li>Troubleshooting</li></ul></dd>
+        </div>
+      </dl>
+    </section>
+
+    <section id="education" class="panel" aria-labelledby="h-education">
+      <h2 id="h-education" class="panel-title">Education and certifications</h2>
+      <ul class="edu">
+        <li><span><strong>B.S. Software Engineering</strong>, University of California, Irvine</span><time datetime="2027-03">Mar 2027</time></li>
+        <li><span><strong>A.S. Computer Science</strong>, Orange Coast College, Costa Mesa, CA</span></li>
+        <li><span>Professional Scrum Master I (PSM I), Scrum.org</span><time datetime="2024-12">Dec 2024</time></li>
+        <li><span>Certified Scrum Professional, Scrum Alliance</span><time datetime="2025-06">Jun 2025</time></li>
+        <li><span>U.S. DoD Secret Clearance (archived)</span></li>
+      </ul>
+      <h3 class="subhead">Military awards</h3>
+      <ul class="chips muted">
+        <li>Air Force Achievement Medal</li>
+        <li>AF Outstanding Unit Award</li>
+        <li>AF Good Conduct Medal</li>
+        <li>National Defense Service Medal</li>
+        <li>Global War on Terrorism Service Medal</li>
+        <li>AF Longevity Service Award</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>Drake Smith, 2026. <a href="Drake_Smith_Resume.pdf" download>Download the one-page resume</a>.</p>
+  </footer>
+
+  <dialog class="lightbox" aria-label="Image viewer">
+    <form method="dialog" class="lb-close-form"><button type="submit" class="lb-btn lb-close" value="close" aria-label="Close image viewer">Close</button></form>
+    <figure>
+      <img src="assets/img/uci-dorm-thumb.avif" alt="" width="560" height="280">
+      <figcaption></figcaption>
+    </figure>
+    <div class="lb-nav">
+      <button type="button" class="lb-btn" data-step="-1" aria-label="Previous image">Previous</button>
+      <span class="lb-count" aria-live="polite"></span>
+      <button type="button" class="lb-btn" data-step="1" aria-label="Next image">Next</button>
+    </div>
+  </dialog>
+</body>
 </html>
